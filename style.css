@@ -805,3 +805,34 @@ footer a:hover { opacity: 1; text-decoration: underline; }
   .talk-card { padding: 24px 20px; }
   .talk-steps { grid-template-columns: 1fr; }
 }
+
+/* ---------- Speaker talk title ---------- */
+.speaker-talk {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.speaker-talk-label {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--teal-600);
+}
+
+.speaker-talk-zh {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+
+.speaker-talk-pending {
+  color: var(--ink-soft);
+  font-style: italic;
+}
