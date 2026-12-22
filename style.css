@@ -836,3 +836,36 @@ footer a:hover { opacity: 1; text-decoration: underline; }
   color: var(--ink-soft);
   font-style: italic;
 }
+
+/* ---------- Sponsor links & groups ---------- */
+a.sponsor-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+a.sponsor-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.sponsor-group-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+  color: var(--teal-800);
+}
+
+.sponsor-group-en {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.grid + .sponsor-group-title {
+  margin-top: 48px;
+}
